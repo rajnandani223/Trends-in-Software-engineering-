@@ -2,8 +2,6 @@
 Assignment _3
 
 
-Assignment _3
-
 Trends in Software Engineering Meaning: Trends in software engineering refer to the latest technologies, methods, and practices that are becoming popular in the development, testing, and maintenance of software. Software engineering is continuously changing to make software faster, safer, more reliable, and easier to use.
 
 Major Trends in Software Engineering
